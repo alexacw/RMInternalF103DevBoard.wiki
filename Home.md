@@ -21,14 +21,14 @@ monitor reset halt
 monitor wait_halt
 monitor poll
 monitor flash probe 0
-monitor stm32f1x mass_erase 0
-monitor flash write_bank 0 C:/Users/acw/Desktop/RMInternalF103DevBoard/build/RMInternalDev.bin 0
+monitor flash write_bank 0 C:/Users/User/Desktop/RMInternalF103DevBoard/build/RMInternalDev.bin 0
 monitor reset halt
 ```
 replace the path of the .bin file with the one you built of course.
+
 10. Click apply and close everything.
-11. To start Debugging with ST-Link, connect the all the devices, run "Run"->"External Tools"->"OpenOCD on STLink (prompts for .cfg target configuration)", in the file prompt choose "C:\ChibiStudio\tools\openocd\scripts\target\stm32f1x_stlink.cfg"
-12. After OpenOCD has started, you can use F11 to start flashing and debugging
+11. To start Debugging with ST-Link, connect the all the devices, run "Run"->"External Tools"->"OpenOCD on STLink (prompts for .cfg target configuration)", in the file prompt choose "C:\ChibiStudio\tools\openocd\scripts\target\stm32f1x_stlink.cfg", you can also modify it so that it won't ask for a file again
+12. After OpenOCD has started, you can use F11 to start flashing and debugging, the board have to be reset to start running again.
 
 
 ### Linux (Ubuntu)
