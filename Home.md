@@ -31,19 +31,6 @@ replace the path of the .bin file with the one you built of course.
 11. To start Debugging with ST-Link, connect the all the devices, run "Run"->"External Tools"->"OpenOCD on STLink (prompts for .cfg target configuration)", in the file prompt choose "C:\ChibiStudio\tools\openocd\scripts\target\stm32f1x_stlink.cfg", you can also modify it so that it won't ask for a file again
 12. After OpenOCD has started, you can use F11 to start flashing and debugging, the board have to be reset to start running again.
 
-
-### Linux (Ubuntu)
-
-1. Download and unzip ChibiOS 18.2.1 from https://sourceforge.net/projects/chibios/files/ChibiOS%20GPL3/Version%2018.2.1/
-
-2. Move the ChibiOS folder to wherever you like, it also contains many demos showing the implementation of its RTOS features and supported HAL functions in different MCUs. 
-
-3. Install the arm-gcc compiler by running `sudo apt install gcc-arm-none-eabi` OR download and install the newest version from ARM's website, install by copying the containing files of the zipped folder to /usr/, sudo is required.
-
-4. Create a symbolic link in the repository folder to the unzipped ChibiOS by `ln -s [path to your donwloaded Chibios] ./ChibiOS_18.2.1`
-
-5. Use `make -j4` in the root folder to compile, where "-j" specify the number of threads (4 here) used for compiling.
-
 ### Debugging with Ozone and jLink
 1. Install SEGGER Ozone
 2. Open the ozoneProj.jdebug project and connect the debugger via the SWD pins
