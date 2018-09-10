@@ -1,7 +1,4 @@
-
-## Toolchain Setup (TBD)
-### Windows 10
-#### A. Using ChibiStudio
+## Windows 10
 1. Head to https://sourceforge.net/projects/chibios/files/ChibiStudio/, download and unzip ChibiStudio_PreviewXXX.zip to your system drive's root (probably C:\\).
 2. Run the provided Eclipse IDE through the "Chibi Studio GCC 7.0" shortcut.
 3. Right click on toy Project Explorer -> Import.. -> choose "C/C++" then "Existing Code as Makefile Project"
