@@ -21,6 +21,7 @@ monitor reset halt
 monitor wait_halt
 monitor poll
 monitor flash probe 0
+monitor stm32f1x mass_erase 0
 monitor flash write_bank 0 C:/Users/User/Desktop/RMInternalF103DevBoard/build/RMInternalDev.bin 0
 monitor reset halt
 ```
