@@ -17,9 +17,14 @@ This is the repository showcasing the usage of ChibiOS on this cheap STM32F103C8
 ### Windows 10
 #### A. Using ChibiStudio
 1. Head to https://sourceforge.net/projects/chibios/files/ChibiStudio/, download and unzip ChibiStudio_PreviewXXX.zip to your system drive's root (probably C:\\).
-2. Run the provided Eclipse IDE by 
-
-
+2. Run the provided Eclipse IDE through the "Chibi Studio GCC 7.0" shortcut.
+3. Right click on toy Project Explorer -> Import.. -> choose "C/C++" then "Existing Code as Makefile Project"
+4. In the "Existing Code Location" session, choose the folder of this repository. No need to choose for "Toolchain for Indexer Settings"
+5. You can now compile the code by selecting the imported project ("RMInternalF103DevBoard") in your "Project Explorer", then click the hammer button on the top toolbar (or right click->Build Project) to build the project.
+#### Do the following steps just for ST-link support
+6. On the top menu bar, click "Run" -> "Debug Configurations", in the "GDB Hardware Debugging" session, create a new configuration
+7. In the "Main" tab, under "C/C++ Application" input the compiled .elf file which is located inside the build folder in the cloned repository. (In my case "C:\Users\acw\Desktop\RMInternalF103DevBoard\build\RMInternalDev.elf")
+8.
 
 ## Building and Debugging
 1. Use `make -j4` in the root folder to compile, where "-j" specify the number of threads (4 here) used for compiling.
