@@ -25,3 +25,6 @@ Loop:
     turn on LED
     ...(until the pattern repeats)
 ```
+In other scenarios, you may need to call a function to check something repeatedly and rapidly (e.g. reading a pin) while doing something with lower frequency (blinking a LED?), where the problem will be more significant.
+
+With threads, the OS can schedule the tasks for you. One can create almost infinite threads running on some function (even same) to run the functions "concurrently". The OS did this by performing a context switch to another thread when the active thread function become inactive (sleep, wait , terminate etc), so that the MCU will always try to run something useful instead of waiting.
