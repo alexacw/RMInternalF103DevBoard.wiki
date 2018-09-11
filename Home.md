@@ -5,7 +5,9 @@ This is the repository showcasing the usage of ChibiOS on this cheap STM32F103C8
 
 ## Why ChibiOS?
 ChibiOS is a embedded RTOS which also comes with its own HAL (Hardware Abstraction Layer), and some useful utilities like the chprintf() and the command shell.
+
 With these functions one can easily program a high performance embedded system.
+
 However, basic RTOS concepts and electrical knowledge are prerequisites, while C/C++ programming basis is fundamental to embedded system development.
 
 For documentation, we will most often refer to ChibiOS/RT 5.0.0 Reference Manual and ChibiOS/HAL 6.0.1 Reference Manual here: chibios.org/dokuwiki/doku.php?id=chibios:documentation:start
