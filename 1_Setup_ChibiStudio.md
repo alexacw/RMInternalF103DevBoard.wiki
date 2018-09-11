@@ -1,4 +1,5 @@
 ## Windows 10
+##### *make sure that you have java 32-bit version installed first
 1. Head to https://sourceforge.net/projects/chibios/files/ChibiStudio/, download and unzip ChibiStudio_PreviewXXX.zip to your system drive's root (probably C:\\).
 2. Run the provided Eclipse IDE through the "Chibi Studio GCC 7.0" shortcut.
 3. Right click on toy Project Explorer -> Import.. -> choose "C/C++" then "Existing Code as Makefile Project"
@@ -23,3 +24,4 @@ replace the path of the .bin file with the one you built of course.
 10. Click apply and close everything.
 11. To start Debugging with ST-Link, connect the all the devices, run "Run"->"External Tools"->"OpenOCD on STLink (prompts for .cfg target configuration)", in the file prompt choose "C:\ChibiStudio\tools\openocd\scripts\target\stm32f1x_stlink.cfg", you can also modify it so that it won't ask for a file again
 12. After OpenOCD has started, you can use F11 to start flashing and debugging, the board have to be reset to start running again.
+##### *you might need to do a hardware reset (pressing the reset button) to the board before and after flashing or debugging to make things work, pay attention to the output terminal.
