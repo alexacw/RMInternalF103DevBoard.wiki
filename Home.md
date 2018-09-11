@@ -10,4 +10,4 @@ With these functions one can easily program a high performance embedded system.
 
 However, basic RTOS concepts and electrical knowledge are prerequisites, while C/C++ programming basis is fundamental to embedded system development.
 
-For documentation, we will most often refer to ChibiOS/RT 5.0.0 Reference Manual and ChibiOS/HAL 6.0.1 Reference Manual here: chibios.org/dokuwiki/doku.php?id=chibios:documentation:start
+For documentation, we will most often refer to ChibiOS/RT 5.0.0 Reference Manual and ChibiOS/HAL 6.0.1 Reference Manual here: http://chibios.org/dokuwiki/doku.php?id=chibios:book:intro
