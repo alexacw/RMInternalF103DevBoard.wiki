@@ -1,7 +1,7 @@
 # RMInternalF103DevBoard
-This is the repository showcasing the usage of ChibiOS on this cheap STM32F103C8T6 board equiped with a IMU, usb to serial converter and CAN bus transceiver. Implementation of common functions and peripherals used in the RoboMaster contest in the team ENTERPRIZE will be demoed here.
+This is the repository showcasing the usage of ChibiOS on this cheap STM32F103C8T6 board equiped with a IMU, usb to serial converter and CAN bus transceiver. Implementation of common functions and peripherals used in the RoboMaster contest by our team ENTERPRIZE will be demonstrated here.
 
-![alt text](https://github.com/alexacw/RMInternalF103DevBoard/blob/master/image.jpeg)
+![](https://github.com/alexacw/RMInternalF103DevBoard/blob/master/image.jpeg)
 
 ## Why ChibiOS?
 ChibiOS is a embedded RTOS which also comes with its own HAL (Hardware Abstraction Layer), and some useful utilities like the chprintf() and the command shell.
