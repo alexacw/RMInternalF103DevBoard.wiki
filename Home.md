@@ -30,16 +30,3 @@ replace the path of the .bin file with the one you built of course.
 10. Click apply and close everything.
 11. To start Debugging with ST-Link, connect the all the devices, run "Run"->"External Tools"->"OpenOCD on STLink (prompts for .cfg target configuration)", in the file prompt choose "C:\ChibiStudio\tools\openocd\scripts\target\stm32f1x_stlink.cfg", you can also modify it so that it won't ask for a file again
 12. After OpenOCD has started, you can use F11 to start flashing and debugging, the board have to be reset to start running again.
-
-### Debugging with Ozone and jLink
-1. Install SEGGER Ozone
-2. Open the ozoneProj.jdebug project and connect the debugger via the SWD pins
-3. Try it yourself
-4. For new projects in Ozone, choose the correct MCU (STM32F103C8) and interface (SWD, USB, 1MHz), then open up the built .elf file (RMInternalDev.elf).
-
-
-### Debugging with Openocd and STLink (TBD)
-
-btw, VSCode is recommanded as the code editor and SEGGER Ozone with jLink as debugger.
-
-## Demoed features (TBD)
